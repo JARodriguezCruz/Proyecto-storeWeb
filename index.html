@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="js/functions.js" defer></script>
+    <title>Tienda NFL</title>
+</head>
+<body>
+    <!-- SIDE MENU (LEFT) -->
+    <aside id="side-menu" class="side-menu" aria-hidden="true">
+        <button id="close-side-menu" class="side-menu__close" aria-label="Cerrar menú">✕</button>
+        <div class="side-menu__content">
+            <h3>Menú</h3>
+            <nav class="side-menu__nav">
+                <a href="#" class="side-link">Inicio</a>
+                <a href="#" class="side-link">Mi Cuenta</a>
+                <a href="#" id="open-teams-panel" class="side-link">Teams</a>
+                <a href="#" class="side-link">Ofertas</a>
+            </nav>
+
+            <hr />
+
+            <h4>Contacto</h4>
+            <p>soporte@tiendanfl.local</p>
+        </div>
+    </aside>  
+
+    <!-- TEAMS PANEL -->
+    <div id="teams-panel" class="teams-panel" aria-hidden="true">
+        <div class="teams-panel__content">
+            <button id="close-teams" class="teams-panel__close" aria-label="Cerrar Teams">✕</button>
+            <h3>Filtrar por Teams</h3>
+            <div id="teams-list" class="teams-list">                
+            </div>
+            <div class="teams-panel__actions">
+                <button id="teams-clear" class="btn">Mostrar todo</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__left">
+            <button id="open-side-menu" class="header__burger" aria-label="Abrir menú">
+                ☰
+            </button>
+            <img class="header__logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7WV_yaZSqH6UHZr-x2dx-5mCA5Cdcp21K1A&s" alt="NFL Logo" />
+        </div>
+
+        <nav class="header__menu">
+            <div class="header__links">
+                <button id="open-teams-header" class="link-btn">Teams</button>
+                <button id="my-account" class="link-btn">Mi Cuenta</button>
+            </div>
+
+            <div class="header__actions">
+                <button id="cart-btn" class="header__cart" aria-label="Abrir carrito">
+                    <img src="img/Carrito.png" alt="Carrito" width="30" class="header__cart-icon" />
+                    <span id="cart-count" class="header__cart-count" aria-live="polite">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- BANNER -->
+        <section class="banner">
+            <h2 class="banner__title">Productos nuevos</h2>
+            <p class="banner__subtitle">Conoce nuestros productos nuevos</p>
+        </section>
+
+        <!-- PRODUCTS GRID -->
+        <section class="products" id="products">
+            
+            <article class="product" data-id="1" data-team="Raiders" data-title="Jersey mens Jim Plunkett" data-img="img/mens-nike-jim-plunkett.avif" data-price="2599.00">
+                <img src="img/mens-nike-jim-plunkett.avif" alt="Jersey mens Jim Plunkett" />
+                <h2>Jersey mens Jim Plunkett</h2>
+                <p class="product__price">$2,599.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="2" data-team="Raiders" data-title="Jersey mens Max Crosby" data-img="img/mens-nike-maxx-crosby.avif" data-price="2399.00">
+                <img src="img/mens-nike-maxx-crosby.avif" alt="Jersey mens Max Crosby" />
+                <h2>Jersey mens Max Crosby</h2>
+                <p class="product__price">$2,399.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="3" data-team="Raiders" data-title="Gorra New Era White/Black" data-img="img/black-las-vegas-raiders-2023-sideline.avif" data-price="800.00">
+                <img src="img/black-las-vegas-raiders-2023-sideline.avif" alt="Gorra New Era" />
+                <h2>Gorra New Era White/Black</h2>
+                <p class="product__price">$800.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="4" data-team="Raiders" data-title="Jersey mens Howie Long" data-img="img/mens-mitchell-and-ness-howie-long-black.avif" data-price="2900.00">
+                <img src="img/mens-mitchell-and-ness-howie-long-black.avif" alt="Jersey mens Howie Long" />
+                <h2>Jersey mens Howie Long</h2>
+                <p class="product__price">$2,900.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="5" data-team="Georgia" data-title="Jersey mens Brock Bowers" data-img="img/mens-nike-brock-bowers-white.avif" data-price="2100.00">
+                <img src="img/mens-nike-brock-bowers-white.avif" alt="Jersey mens Brock Bowers" />
+                <h2>Jersey mens Brock Bowers</h2>
+                <p class="product__price">$2,100.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="6" data-team="Raiders" data-title="Jersey Womens Max Crosby" data-img="img/womens-nike-maxx-crosby-white.avif" data-price="2399.00">
+                <img src="img/womens-nike-maxx-crosby-white.avif" alt="Jersey Womens Max Crosby" />
+                <h2>Jersey Womens Max Crosby</h2>
+                <p class="product__price">$2,399.00</p>
+                <button class="product__btn product-card__btn--disabled" disabled>Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="7" data-team="Raiders" data-title="Womens long-sleeved t-shirt" data-img="img/black-las-vegas-raiders-redzone-blitz.avif" data-price="1400.00">
+                <img src="img/black-las-vegas-raiders-redzone-blitz.avif" alt="Womens long-sleeved t-shirt" />
+                <h2>Womens long-sleeved t-shirt</h2>
+                <p class="product__price">$1,400.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="8" data-team="Raiders" data-title="Mens sleeveless sweatshirt" data-img="img/mens-nike-black-las-vegas-raiders-sideline.avif" data-price="1200.00">
+                <img src="img/mens-nike-black-las-vegas-raiders-sideline.avif" alt="Mens sleeveless sweatshirt" />
+                <h2>Mens sleeveless sweatshirt</h2>
+                <p class="product__price">$1,200.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="9" data-team="Raiders" data-title="Pañalero Raiders" data-img="img/Pañalero raiders.avif" data-price="799.00">
+                <img src="img/Pañalero raiders.avif" alt="Pañalero Raiders" />
+                <h2>Pañalero Raiders</h2>
+                <p class="product__price">$799.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="10" data-team="Raiders" data-title="Jersey womens Charles Woodson" data-img="img/womens-mitchell-and-ness-charles-woodson-black.avif" data-price="2199.00">
+                <img src="img/womens-mitchell-and-ness-charles-woodson-black.avif" alt="Jersey womens Charles Woodson" />
+                <h2>Jersey womens Charles Woodson</h2>
+                <p class="product__price">$2,199.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+
+            <article class="product" data-id="11" data-team="Raiders" data-title="Womens Hoddie" data-img="img/womens-nike-black-las-vegas-raiders.webp" data-price="1399.00">
+                <img src="img/womens-nike-black-las-vegas-raiders.webp" alt="Womens Hoddie" />
+                <h2>Womens Hoddie</h2>
+                <p class="product__price">$1,399.00</p>
+                <button class="product__btn">Agregar al carrito</button>
+            </article>
+        </section>
+    </main>
+
+    <!-- CART (RIGHT) -->
+    <aside id="cart-panel" class="cart-panel" aria-hidden="true">
+        <button id="close-cart" class="cart-panel__close" aria-label="Cerrar carrito">✕</button>
+        <h2 class="cart-panel__title">Carrito</h2>
+        <div id="cart-items" class="cart-panel__items">
+            <p class="cart-empty">Tu carrito está vacío.</p>
+        </div>
+
+        <div class="cart-panel__footer">
+            <div class="cart-panel__total">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button id="checkout-btn" class="btn primary" disabled>Ir a pagar</button>
+            <button id="clear-cart" class="btn">Vaciar carrito</button>
+        </div>
+    </aside>
+
+    <footer class="footer">
+        <img class="header__logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7WV_yaZSqH6UHZr-x2dx-5mCA5Cdcp21K1A&s" alt="NFL Logo" />
+        <img class="footer__logoNFL" src="img/NFL.png" alt="NFL Logo" />
+        <nav class="footer__social">
+            <a href="https://www.facebook.com/NFL/" target="_blank" rel="noopener">
+                <img src="img/facebook.png" width="75" alt="Facebook" />
+            </a>
+            <a href="https://x.com/nflmx" target="_blank" rel="noopener">
+                <img src="img/twitter.png" width="75" alt="Twitter" />
+            </a>
+            <a href="https://www.instagram.com/nflmx/" target="_blank" rel="noopener">
+                <img src="img/instagram.png" width="60" alt="Instagram" />
+            </a>
+        </nav>
+    </footer>
+</body>
+</html>
