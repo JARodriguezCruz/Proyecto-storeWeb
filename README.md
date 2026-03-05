@@ -103,7 +103,7 @@ Contiene todos los recursos gráficos del proyecto.
 1️⃣ Clonar el repositorio
 
 ```
-git clone https://github.com/tuusuario/nfl-store.git
+git clone https://github.com/JARodriguezCruz/Proyecto-storeWeb.git
 ```
 
 2️⃣ Entrar al proyecto
